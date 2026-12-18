@@ -18,3 +18,34 @@ Thumbs.db
 !.vscode/extensions.json
 *.log
 npm-debug.log*
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Additional environment files
+*.env
+
+# Frontend build
+frontend/dist/
+frontend/.vite/
+
+# Uploads and generated models
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+ml/models/*.joblib
+ml/models/*.json
+!ml/models/.gitkeep
