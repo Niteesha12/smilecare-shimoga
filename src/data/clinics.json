@@ -1,0 +1,375 @@
+[
+  {
+    "id": "sc-vidyanagar-01",
+    "clinicName": "[Sample] Malnad Apex Dental Hospital",
+    "area": "Vidyanagar",
+    "address": "2nd Cross, Near Sahyadri College Road, Vidyanagar, Shivamogga 577203",
+    "lat": 13.9388,
+    "lng": 75.5762,
+    "phone": "+91 8182 240101",
+    "timings": "09:00 AM - 08:30 PM",
+    "rating": 4.9,
+    "services": [
+      "Root Canal",
+      "Implants",
+      "Braces/Aligners",
+      "Teeth Whitening",
+      "Scaling",
+      "Emergency Care"
+    ],
+    "photos": [
+      "/images/clinics/clinic-1.svg",
+      "/images/clinics/clinic-2.svg",
+      "/images/clinics/clinic-3.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Ananya Rao",
+      "qualification": "MDS (Endodontics & Conservative Dentistry)",
+      "specialization": "Microscopic Root Canal & Implants",
+      "experienceYears": 14,
+      "photo": "/images/doctors/doc-1.svg",
+      "languages": ["Kannada", "English", "Hindi"]
+    }
+  },
+  {
+    "id": "sc-bhroad-02",
+    "clinicName": "[Sample] Tunga Pearl Dental Care",
+    "area": "BH Road",
+    "address": "Opp. McGann Teaching Hospital Gate, B.H. Road, Shivamogga 577201",
+    "lat": 13.9316,
+    "lng": 75.5688,
+    "phone": "+91 8182 221402",
+    "timings": "08:30 AM - 09:00 PM",
+    "rating": 4.8,
+    "services": [
+      "Emergency Care",
+      "Root Canal",
+      "Dentures",
+      "Scaling",
+      "Pediatric Dentistry"
+    ],
+    "photos": [
+      "/images/clinics/clinic-2.svg",
+      "/images/clinics/clinic-4.svg",
+      "/images/clinics/clinic-1.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Raghavendra Kulkarni",
+      "qualification": "MDS (Prosthodontics & Implantology)",
+      "specialization": "Full Mouth Rehabilitation & Dentures",
+      "experienceYears": 18,
+      "photo": "/images/doctors/doc-2.svg",
+      "languages": ["Kannada", "English", "Marathi"]
+    }
+  },
+  {
+    "id": "sc-gopala-03",
+    "clinicName": "[Sample] Gopala Orthodontic & Align Studio",
+    "area": "Gopala",
+    "address": "100 Feet Road, Gopala Gowda Extension, Shivamogga 577205",
+    "lat": 13.9452,
+    "lng": 75.5528,
+    "phone": "+91 8182 251703",
+    "timings": "09:30 AM - 08:00 PM",
+    "rating": 4.9,
+    "services": [
+      "Braces/Aligners",
+      "Cosmetic Dentistry",
+      "Teeth Whitening",
+      "Scaling",
+      "Pediatric Dentistry"
+    ],
+    "photos": [
+      "/images/clinics/clinic-3.svg",
+      "/images/clinics/clinic-1.svg",
+      "/images/clinics/clinic-5.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Meghana Hegde",
+      "qualification": "MDS (Orthodontics & Dentofacial Orthopedics)",
+      "specialization": "Clear Aligners & Smile Designing",
+      "experienceYears": 11,
+      "photo": "/images/doctors/doc-3.svg",
+      "languages": ["Kannada", "English", "Hindi"]
+    }
+  },
+  {
+    "id": "sc-savalanga-04",
+    "clinicName": "[Sample] Sahyadri Multispeciality Dental Hub",
+    "area": "Savalanga Road",
+    "address": "2nd Stage, Savalanga Road, Near Jail Circle, Shivamogga 577201",
+    "lat": 13.9372,
+    "lng": 75.5625,
+    "phone": "+91 8182 273304",
+    "timings": "09:00 AM - 09:00 PM",
+    "rating": 4.7,
+    "services": [
+      "Implants",
+      "Root Canal",
+      "Cosmetic Dentistry",
+      "Dentures",
+      "Emergency Care"
+    ],
+    "photos": [
+      "/images/clinics/clinic-4.svg",
+      "/images/clinics/clinic-2.svg",
+      "/images/clinics/clinic-6.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Vikramaditya Gowda",
+      "qualification": "MDS (Oral & Maxillofacial Surgery)",
+      "specialization": "Dental Implants & Wisdom Tooth Surgery",
+      "experienceYears": 16,
+      "photo": "/images/doctors/doc-4.svg",
+      "languages": ["Kannada", "English", "Telugu"]
+    }
+  },
+  {
+    "id": "sc-durgigudi-05",
+    "clinicName": "[Sample] Durgigudi Lumina Dental Clinic",
+    "area": "Durgigudi",
+    "address": "3rd Parallel Road, Durgigudi, Shivamogga 577201",
+    "lat": 13.9344,
+    "lng": 75.5712,
+    "phone": "+91 8182 228905",
+    "timings": "10:00 AM - 08:30 PM",
+    "rating": 4.8,
+    "services": [
+      "Cosmetic Dentistry",
+      "Teeth Whitening",
+      "Root Canal",
+      "Scaling",
+      "Braces/Aligners"
+    ],
+    "photos": [
+      "/images/clinics/clinic-5.svg",
+      "/images/clinics/clinic-3.svg",
+      "/images/clinics/clinic-1.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Shilpa Deshpande",
+      "qualification": "MDS (Aesthetic & Restorative Dentistry)",
+      "specialization": "Laser Whitening & Ceramic Veneers",
+      "experienceYears": 12,
+      "photo": "/images/doctors/doc-5.svg",
+      "languages": ["Kannada", "English", "Hindi"]
+    }
+  },
+  {
+    "id": "sc-kuvempu-06",
+    "clinicName": "[Sample] Kuvempu Nagar Kids & Family Dental",
+    "area": "Kuvempu Nagar",
+    "address": "80 Feet Road, Near Park Circle, Kuvempu Nagar, Shivamogga 577204",
+    "lat": 13.9511,
+    "lng": 75.5619,
+    "phone": "+91 8182 264106",
+    "timings": "09:30 AM - 07:30 PM",
+    "rating": 4.9,
+    "services": [
+      "Pediatric Dentistry",
+      "Braces/Aligners",
+      "Scaling",
+      "Teeth Whitening",
+      "Root Canal"
+    ],
+    "photos": [
+      "/images/clinics/clinic-6.svg",
+      "/images/clinics/clinic-4.svg",
+      "/images/clinics/clinic-2.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Nandini Bhat",
+      "qualification": "MDS (Pedodontics & Preventive Dentistry)",
+      "specialization": "Pain-Free Kids Dentistry & Habit Correction",
+      "experienceYears": 10,
+      "photo": "/images/doctors/doc-6.svg",
+      "languages": ["Kannada", "English", "Tulu"]
+    }
+  },
+  {
+    "id": "sc-vinobanagar-07",
+    "clinicName": "[Sample] Vinobanagar Enamel & Implant Center",
+    "area": "Vinobanagar",
+    "address": "Police Chowki Road, 1st Stage, Vinobanagar, Shivamogga 577204",
+    "lat": 13.9494,
+    "lng": 75.5734,
+    "phone": "+91 8182 248207",
+    "timings": "09:00 AM - 08:00 PM",
+    "rating": 4.6,
+    "services": [
+      "Implants",
+      "Dentures",
+      "Root Canal",
+      "Scaling",
+      "Emergency Care"
+    ],
+    "photos": [
+      "/images/clinics/clinic-1.svg",
+      "/images/clinics/clinic-5.svg",
+      "/images/clinics/clinic-4.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Karthikeya Murthy",
+      "qualification": "MDS (Periodontics & Oral Implantology)",
+      "specialization": "Gum Laser Therapy & Basal Implants",
+      "experienceYears": 15,
+      "photo": "/images/doctors/doc-2.svg",
+      "languages": ["Kannada", "English", "Hindi"]
+    }
+  },
+  {
+    "id": "sc-ashoknagar-08",
+    "clinicName": "[Sample] Ashok Nagar BrightSmile Dental",
+    "area": "Ashok Nagar",
+    "address": "Main Road, Near Nirmala Nursing Home, Ashok Nagar, Shivamogga 577202",
+    "lat": 13.9248,
+    "lng": 75.5611,
+    "phone": "+91 8182 231908",
+    "timings": "09:00 AM - 08:00 PM",
+    "rating": 4.5,
+    "services": [
+      "Scaling",
+      "Root Canal",
+      "Dentures",
+      "Pediatric Dentistry",
+      "Teeth Whitening"
+    ],
+    "photos": [
+      "/images/clinics/clinic-2.svg",
+      "/images/clinics/clinic-6.svg",
+      "/images/clinics/clinic-3.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Pradeep Shenoy",
+      "qualification": "BDS, PG Cert. (Endodontics)",
+      "specialization": "Single-Sitting Root Canal & Preventive Care",
+      "experienceYears": 13,
+      "photo": "/images/doctors/doc-4.svg",
+      "languages": ["Kannada", "English", "Konkani"]
+    }
+  },
+  {
+    "id": "sc-tilaknagar-09",
+    "clinicName": "[Sample] Tilak Nagar Crown & Smile Studio",
+    "area": "Tilak Nagar",
+    "address": "2nd Main, Tilak Nagar, Near Sharavathi Nagar Cross, Shivamogga 577201",
+    "lat": 13.9301,
+    "lng": 75.5768,
+    "phone": "+91 8182 225609",
+    "timings": "10:00 AM - 09:00 PM",
+    "rating": 4.8,
+    "services": [
+      "Cosmetic Dentistry",
+      "Braces/Aligners",
+      "Implants",
+      "Teeth Whitening",
+      "Dentures"
+    ],
+    "photos": [
+      "/images/clinics/clinic-3.svg",
+      "/images/clinics/clinic-4.svg",
+      "/images/clinics/clinic-1.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Deepika Shetty",
+      "qualification": "MDS (Prosthodontics & Crown Bridge)",
+      "specialization": "Zirconia Crowns & Digital Smile Makeovers",
+      "experienceYears": 9,
+      "photo": "/images/doctors/doc-1.svg",
+      "languages": ["Kannada", "English", "Tulu", "Hindi"]
+    }
+  },
+  {
+    "id": "sc-jayanagar-10",
+    "clinicName": "[Sample] Jayanagar 24x7 Dental Trauma & Care",
+    "area": "Jayanagar",
+    "address": "4th Cross, Jayanagar, Near KSRTC Bus Stand Link Road, Shivamogga 577201",
+    "lat": 13.9265,
+    "lng": 75.5735,
+    "phone": "+91 8182 299110",
+    "timings": "00:00 AM - 11:59 PM",
+    "rating": 4.7,
+    "services": [
+      "Emergency Care",
+      "Root Canal",
+      "Implants",
+      "Pediatric Dentistry",
+      "Scaling"
+    ],
+    "photos": [
+      "/images/clinics/clinic-4.svg",
+      "/images/clinics/clinic-5.svg",
+      "/images/clinics/clinic-6.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Harsha Vardhan",
+      "qualification": "MDS (Oral & Maxillofacial Surgery)",
+      "specialization": "Emergency Dental Trauma & Surgical Extractions",
+      "experienceYears": 17,
+      "photo": "/images/doctors/doc-2.svg",
+      "languages": ["Kannada", "English", "Hindi"]
+    }
+  },
+  {
+    "id": "sc-gandhibazaar-11",
+    "clinicName": "[Sample] Gandhi Bazaar Heritage Dental Clinic",
+    "area": "Gandhi Bazaar",
+    "address": "1st Floor, Ramanna Shetty Complex, Gandhi Bazaar, Shivamogga 577202",
+    "lat": 13.9212,
+    "lng": 75.5689,
+    "phone": "+91 8182 220811",
+    "timings": "09:30 AM - 08:00 PM",
+    "rating": 4.6,
+    "services": [
+      "Dentures",
+      "Scaling",
+      "Root Canal",
+      "Teeth Whitening",
+      "Cosmetic Dentistry"
+    ],
+    "photos": [
+      "/images/clinics/clinic-5.svg",
+      "/images/clinics/clinic-1.svg",
+      "/images/clinics/clinic-2.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Savitha Prabhu",
+      "qualification": "MDS (Conservative Dentistry)",
+      "specialization": "Geriatric Dentures & Painless Fillings",
+      "experienceYears": 21,
+      "photo": "/images/doctors/doc-3.svg",
+      "languages": ["Kannada", "English", "Konkani"]
+    }
+  },
+  {
+    "id": "sc-alkola-12",
+    "clinicName": "[Sample] Alkola Precision Align & Implant Care",
+    "area": "Alkola",
+    "address": "Sagar Road Circle, Alkola Extension, Shivamogga 577204",
+    "lat": 13.9562,
+    "lng": 75.5579,
+    "phone": "+91 8182 259412",
+    "timings": "09:00 AM - 08:30 PM",
+    "rating": 4.8,
+    "services": [
+      "Braces/Aligners",
+      "Implants",
+      "Pediatric Dentistry",
+      "Cosmetic Dentistry",
+      "Emergency Care"
+    ],
+    "photos": [
+      "/images/clinics/clinic-6.svg",
+      "/images/clinics/clinic-3.svg",
+      "/images/clinics/clinic-4.svg"
+    ],
+    "headDoctor": {
+      "name": "Dr. Chethan Nayak",
+      "qualification": "MDS (Orthodontics & Implantology)",
+      "specialization": "3D Digital Aligners & Guided Implants",
+      "experienceYears": 12,
+      "photo": "/images/doctors/doc-4.svg",
+      "languages": ["Kannada", "English", "Hindi", "Tulu"]
+    }
+  }
+]

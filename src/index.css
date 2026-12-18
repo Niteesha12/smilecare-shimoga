@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #f4f8ff;
+    --bg-secondary: #ffffff;
+    --text-primary: #0a1128;
+    --text-secondary: #3b4b6b;
+    --glass-bg: rgba(255, 255, 255, 0.78);
+    --glass-border: rgba(20, 224, 195, 0.28);
+    --glass-shadow: 0 14px 40px rgba(10, 17, 40, 0.08);
+    --mesh-opacity: 0.45;
+  }
+
+  .dark {
+    --bg-primary: #0a1128;
+    --bg-secondary: #111b3a;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --glass-bg: rgba(17, 27, 58, 0.62);
+    --glass-border: rgba(20, 224, 195, 0.22);
+    --glass-shadow: 0 16px 48px rgba(3, 7, 20, 0.55);
+    --mesh-opacity: 0.75;
+  }
+
+  html {
+    scroll-behavior: auto;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Kannada', system-ui, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', 'Noto Sans Kannada', Georgia, serif;
+  }
+}
+
+/* Glassmorphism surface */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(10, 17, 40, 0.08);
+}
+
+.dark .glass-nav {
+  background: rgba(10, 17, 40, 0.78);
+  border-bottom: 1px solid rgba(20, 224, 195, 0.16);
+}
+
+/* Shimmering gradient text */
+.shimmer-text {
+  background: linear-gradient(
+    110deg,
+    #14e0c3 0%,
+    #3b82f6 28%,
+    #f5c26b 50%,
+    #14e0c3 72%,
+    #3b82f6 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4.5s linear infinite;
+}
+
+.dark .headline-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #c7f9f1 48%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.headline-gradient {
+  background: linear-gradient(135deg, #0a1128 0%, #1e3a8a 55%, #0bb8a0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Animated Gradient Mesh Background */
+.gradient-mesh {
+  position: relative;
+  overflow: hidden;
+}
+
+.gradient-mesh::before,
+.gradient-mesh::after {
+  content: '';
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(95px);
+  opacity: var(--mesh-opacity);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.gradient-mesh::before {
+  width: 48vw;
+  height: 48vw;
+  max-width: 680px;
+  max-height: 680px;
+  top: -12%;
+  left: -8%;
+  background: radial-gradient(circle, rgba(20, 224, 195, 0.24), transparent 70%);
+  animation: meshFloat 16s ease-in-out infinite alternate;
+}
+
+.gradient-mesh::after {
+  width: 46vw;
+  height: 46vw;
+  max-width: 640px;
+  max-height: 640px;
+  bottom: -14%;
+  right: -8%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.24), transparent 70%);
+  animation: meshFloat 20s ease-in-out infinite alternate-reverse;
+}
+
+/* Clip-path slide reveal utility */
+.slide-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Custom Leaflet dark/light popup overrides */
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  z-index: 10;
+}
+
+.dark .leaflet-popup-content-wrapper,
+.dark .leaflet-popup-tip {
+  background: rgba(10, 17, 40, 0.94);
+  color: #f8fafc;
+  border: 1px solid rgba(20, 224, 195, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Custom glowing tooth pin pulse */
+@keyframes pinPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(20, 224, 195, 0.6);
+  }
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 12px rgba(20, 224, 195, 0);
+  }
+}
+
+.tooth-pin-badge {
+  animation: pinPulse 2.4s ease-in-out infinite;
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Focus visibility for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #14e0c3;
+  outline-offset: 2px;
+}
+
+/* Print styles for Appointment Pass */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-appointment-card,
+  #printable-appointment-card * {
+    visibility: visible;
+  }
+  #printable-appointment-card {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff !important;
+    color: #0a1128 !important;
+    border: 2px solid #0a1128 !important;
+    box-shadow: none !important;
+  }
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

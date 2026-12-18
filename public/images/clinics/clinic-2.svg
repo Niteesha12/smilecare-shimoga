@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C1736"/>
+      <stop offset="100%" stop-color="#163A59"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0C1736" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <rect width="800" height="500" fill="url(#glow1)"/>
+  <!-- Architectural ceiling light strips -->
+  <path d="M90 70 H710" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+  <path d="M160 95 H640" stroke="#F5C26B" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
+  <!-- Frosted glass clinic interior panels -->
+  <rect x="65" y="130" width="210" height="270" rx="22" fill="url(#glass1)" stroke="#3B82F6" stroke-opacity="0.28"/>
+  <rect x="295" y="110" width="230" height="290" rx="24" fill="url(#glass1)" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <rect x="545" y="130" width="190" height="270" rx="22" fill="url(#glass1)" stroke="#F5C26B" stroke-opacity="0.28"/>
+  <!-- Stylized modern dental chair silhouette -->
+  <path d="M350 325 C355 270 385 245 435 245 L468 205 C475 196 490 202 486 214 L465 272 C460 286 446 294 432 294 H390 L372 340 H455 C466 340 472 355 460 362 H348 C338 355 342 336 350 325 Z" fill="#3B82F6" fill-opacity="0.85"/>
+  <!-- Overhead dental lamp arm -->
+  <path d="M335 135 L385 170 L422 162" stroke="#F8FAFC" stroke-opacity="0.65" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="428" cy="162" rx="22" ry="9" fill="#F5C26B" fill-opacity="0.85"/>
+  <path d="M412 170 L392 238 L452 238 L442 170 Z" fill="#3B82F6" fill-opacity="0.16"/>
+  <!-- Left glass monitor screen -->
+  <rect x="92" y="165" width="156" height="98" rx="12" fill="#060B1A" fill-opacity="0.65" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <path d="M158 192 C148 192 142 200 142 210 C142 222 149 231 153 242 C155 247 160 247 162 241 C164 235 167 231 170 231 C173 231 176 235 178 241 C180 247 185 247 187 242 C191 231 198 222 198 210 C198 200 192 192 182 192 C176 192 173 196 170 196 C167 196 164 192 158 192 Z" stroke="#3B82F6" stroke-width="2.5" fill="#3B82F6" fill-opacity="0.18"/>
+  <path d="M108 292 H232 M108 314 H196 M108 336 H214" stroke="#E2E8F0" stroke-opacity="0.32" stroke-width="6" stroke-linecap="round"/>
+  <!-- Right clinical cabinetry -->
+  <rect x="572" y="165" width="136" height="190" rx="14" fill="#060B1A" fill-opacity="0.4" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <circle cx="640" cy="218" r="28" stroke="#F5C26B" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M628 218 H652 M640 206 V230" stroke="#F5C26B" stroke-width="3" stroke-linecap="round"/>
+  <rect x="590" y="272" width="100" height="10" rx="5" fill="#3B82F6" fill-opacity="0.4"/>
+  <rect x="590" y="294" width="76" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.22"/>
+  <!-- Subtle label pill -->
+  <rect x="65" y="424" width="290" height="34" rx="17" fill="#060B1A" fill-opacity="0.72" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <circle cx="88" cy="441" r="5" fill="#3B82F6"/>
+  <text x="104" y="446" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">BH ROAD PAVILION</text>
+  <text x="735" y="446" text-anchor="end" fill="#F5C26B" font-family="system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">24×7 TRAUMA & IMPLANTS</text>
+</svg>
